@@ -5,7 +5,7 @@ Recently, Vietnam has experienced plenty of foreign travelers flocking to the na
 
 That's the reason why in an aim to manage the total quantity of tourists and adjust things much less difficult for them to arrive in Vietnam, the government has advanced their most recent [visa policy for Vietnam](https://greenvisa.io/vietnam-visa-policy/).
 
-It is a popular truth for travelers they will need to get a legit visa to go into a different country, especially to Vietnam. Nonetheless, as suggested in the Vietnam visa policy(MIND), a group of overseas travelers isn't required to possess a visa because their nations have signed a visa exemption agreement with Vietnam authorities. These nations' citizens are allowed to stay in Vietnam with no visa for a certain time period. Under which, visitors need to ask for a new Vietnam visa. Under is a list of nations suitable for visa exemption:
+It is a popular truth for travelers they will need to get a legit visa to go into a different country, especially to Vietnam. Nonetheless, as suggested in the [Vietnam visa policy](https://www.minds.com/blog/view/807539203635806208), a group of overseas travelers isn't required to possess a visa because their nations have signed a visa exemption agreement with Vietnam authorities. These nations' citizens are allowed to stay in Vietnam with no visa for a certain time period. Under which, visitors need to ask for a new Vietnam visa. Under is a list of nations suitable for visa exemption:
 
 •	Some European countries, including Denmark, Belarus, Germany, Finland, France, Norway, Italy, Spain, Russia, United Kingdom, and Sweden
 
@@ -20,4 +20,4 @@ In case visitors are not looking to go with the very first alternative and live 
 
 Lastly, the final alternative to obtain visa as per visa policy of Vietnam is digital Visa which is also recognized as evisa Vietnam. This method has been formed in early February 2017 that allows foreign tourists to employ by themselves through the internet or use a government-registered tourist agent on their behalves to get a visa for Vietnam. This visa type is legitimate for 30 days and used for single entry only. However, remember the Vietnam e-visa is merely applied for 46 nations at the moment. If candidates wish to submit an application online, picking on arrival visa Vietnam are a much better method for them.
 
-Those who are looking to learn more about new visa policy Vietnam about to these three approaches can assess Vietnam government's site or take a peek at Greenvisa landing page, (PEARLTREES) click to see
+Those who are looking to learn more about new visa policy Vietnam about to these three approaches can assess Vietnam government's site or take a peek at Greenvisa landing page, [click to see](http://www.pearltrees.com/vietnamvisalooney/item219185032)
